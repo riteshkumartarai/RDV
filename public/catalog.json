@@ -1,0 +1,779 @@
+{
+  "version": 2,
+  "visitFeePaise": 9900,
+  "services": [
+    {
+      "id": "fabric-sofa",
+      "group": "Sofa & upholstery",
+      "name": "Fabric sofa cleaning",
+      "description": "A thoughtful refresh for your everyday seating.",
+      "icon": "✦",
+      "variants": [
+        {
+          "id": "fabric-1",
+          "label": "3 seats",
+          "pricePaise": 39900
+        },
+        {
+          "id": "fabric-2",
+          "label": "4 seats",
+          "pricePaise": 49900
+        },
+        {
+          "id": "fabric-3",
+          "label": "5 seats",
+          "pricePaise": 59900
+        },
+        {
+          "id": "fabric-4",
+          "label": "6 seats",
+          "pricePaise": 69900
+        },
+        {
+          "id": "fabric-5",
+          "label": "7 seats",
+          "pricePaise": 79900
+        },
+        {
+          "id": "fabric-6",
+          "label": "8 seats",
+          "pricePaise": 89900
+        },
+        {
+          "id": "fabric-7",
+          "label": "9 seats",
+          "pricePaise": 99900
+        },
+        {
+          "id": "fabric-8",
+          "label": "10 seats",
+          "pricePaise": 109900
+        },
+        {
+          "id": "fabric-9",
+          "label": "11 seats",
+          "pricePaise": 119900
+        },
+        {
+          "id": "fabric-10",
+          "label": "12 seats",
+          "pricePaise": 129900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "leather-sofa",
+      "group": "Sofa & upholstery",
+      "name": "Leather sofa cleaning & polishing",
+      "description": "Clean and polish leather seating.",
+      "icon": "✦",
+      "variants": [
+        {
+          "id": "leather-1",
+          "label": "3 seats",
+          "pricePaise": 39900
+        },
+        {
+          "id": "leather-2",
+          "label": "4 seats",
+          "pricePaise": 49900
+        },
+        {
+          "id": "leather-3",
+          "label": "5 seats",
+          "pricePaise": 59900
+        },
+        {
+          "id": "leather-4",
+          "label": "6 seats",
+          "pricePaise": 69900
+        },
+        {
+          "id": "leather-5",
+          "label": "7 seats",
+          "pricePaise": 79900
+        },
+        {
+          "id": "leather-6",
+          "label": "8 seats",
+          "pricePaise": 89900
+        },
+        {
+          "id": "leather-7",
+          "label": "9 seats",
+          "pricePaise": 99900
+        },
+        {
+          "id": "leather-8",
+          "label": "10 seats",
+          "pricePaise": 109900
+        },
+        {
+          "id": "leather-9",
+          "label": "11 seats",
+          "pricePaise": 119900
+        },
+        {
+          "id": "leather-10",
+          "label": "12 seats",
+          "pricePaise": 129900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "sofa-bed",
+      "group": "Sofa & upholstery",
+      "name": "Sofa cum bed cleaning",
+      "description": "Care for versatile seating and sleeping spaces.",
+      "icon": "✦",
+      "variants": [
+        {
+          "id": "sofabed-1",
+          "label": "1 seat",
+          "pricePaise": 39900
+        },
+        {
+          "id": "sofabed-2",
+          "label": "2 seats",
+          "pricePaise": 64900
+        },
+        {
+          "id": "sofabed-3",
+          "label": "3 seats",
+          "pricePaise": 89900
+        },
+        {
+          "id": "sofabed-4",
+          "label": "4 seats",
+          "pricePaise": 114900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "carpet",
+      "group": "Sofa & upholstery",
+      "name": "Carpet cleaning",
+      "description": "A deeper clean for carpets of different sizes.",
+      "icon": "◇",
+      "variants": [
+        {
+          "id": "carpet-1",
+          "label": "Extra small · up to 25 sq ft",
+          "pricePaise": 39900
+        },
+        {
+          "id": "carpet-2",
+          "label": "Small · 25–50 sq ft",
+          "pricePaise": 55900
+        },
+        {
+          "id": "carpet-3",
+          "label": "Medium · 50–100 sq ft",
+          "pricePaise": 79900
+        },
+        {
+          "id": "carpet-4",
+          "label": "Large · 100–150 sq ft",
+          "pricePaise": 94900
+        },
+        {
+          "id": "carpet-5",
+          "label": "Extra large · 150–200 sq ft",
+          "pricePaise": 119900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "mattress",
+      "group": "Sofa & upholstery",
+      "name": "Mattress, bed & headboard",
+      "description": "Refresh your bedroom essentials.",
+      "icon": "◇",
+      "variants": [
+        {
+          "id": "mattress-1",
+          "label": "Fabric headboard",
+          "pricePaise": 24900
+        },
+        {
+          "id": "mattress-2",
+          "label": "Single mattress",
+          "pricePaise": 39900
+        },
+        {
+          "id": "mattress-3",
+          "label": "Double mattress",
+          "pricePaise": 59900
+        },
+        {
+          "id": "mattress-4",
+          "label": "Single bed",
+          "pricePaise": 44900
+        },
+        {
+          "id": "mattress-5",
+          "label": "Double bed",
+          "pricePaise": 84900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "recliner",
+      "group": "Sofa & upholstery",
+      "name": "Recliner & lounge chair",
+      "description": "Care for your favourite place to unwind.",
+      "icon": "◇",
+      "variants": [
+        {
+          "id": "recliner-1",
+          "label": "1 seater",
+          "pricePaise": 24900
+        },
+        {
+          "id": "recliner-2",
+          "label": "2 seater",
+          "pricePaise": 44900
+        },
+        {
+          "id": "recliner-3",
+          "label": "3 seater",
+          "pricePaise": 59900
+        }
+      ],
+      "note": "Removal of paint or ink stains is not covered.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "weekly-bathroom",
+      "group": "Bathroom cleaning",
+      "name": "Weekly bathroom cleaning",
+      "description": "A weekly cleaning plan, priced per visit.",
+      "icon": "◌",
+      "variants": [
+        {
+          "id": "weekly-1",
+          "label": "1 bathroom",
+          "pricePaise": 24900
+        },
+        {
+          "id": "weekly-2",
+          "label": "2 bathrooms",
+          "pricePaise": 44900
+        },
+        {
+          "id": "weekly-3",
+          "label": "3 bathrooms",
+          "pricePaise": 64900
+        },
+        {
+          "id": "weekly-4",
+          "label": "4 bathrooms",
+          "pricePaise": 84900
+        },
+        {
+          "id": "weekly-5",
+          "label": "5 bathrooms",
+          "pricePaise": 99900
+        }
+      ],
+      "note": "Weekly subscription pricing is per visit. The team will confirm the schedule; this request does not start a subscription.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "intense-bathroom",
+      "group": "Bathroom cleaning",
+      "name": "Intense bathroom cleaning",
+      "description": "One-time cleaning for a fresh bathroom.",
+      "icon": "◌",
+      "variants": [
+        {
+          "id": "intense-1",
+          "label": "1 bathroom",
+          "pricePaise": 39900
+        },
+        {
+          "id": "intense-2",
+          "label": "2 bathrooms",
+          "pricePaise": 79900
+        },
+        {
+          "id": "intense-3",
+          "label": "3 bathrooms",
+          "pricePaise": 119900
+        },
+        {
+          "id": "intense-4",
+          "label": "4 bathrooms",
+          "pricePaise": 159900
+        },
+        {
+          "id": "intense-5",
+          "label": "5 bathrooms",
+          "pricePaise": 199900
+        },
+        {
+          "id": "intense-6",
+          "label": "6 bathrooms",
+          "pricePaise": 239900
+        }
+      ],
+      "note": "Excludes cement and rust stains, cabinet interiors, buckets, mugs, stools, and dismantling or cleaning appliances.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "movein-bathroom",
+      "group": "Bathroom cleaning",
+      "name": "Move-in bathroom cleaning",
+      "description": "A fresh start for your new space.",
+      "icon": "◌",
+      "variants": [
+        {
+          "id": "movein-1",
+          "label": "1 bathroom",
+          "pricePaise": 62900
+        },
+        {
+          "id": "movein-2",
+          "label": "2 bathrooms",
+          "pricePaise": 125800
+        },
+        {
+          "id": "movein-3",
+          "label": "3 bathrooms",
+          "pricePaise": 188700
+        },
+        {
+          "id": "movein-4",
+          "label": "4 bathrooms",
+          "pricePaise": 251600
+        },
+        {
+          "id": "movein-5",
+          "label": "5 bathrooms",
+          "pricePaise": 314500
+        },
+        {
+          "id": "movein-6",
+          "label": "6 bathrooms",
+          "pricePaise": 377400
+        }
+      ],
+      "note": "Excludes cement and rust stains, cabinet interiors, buckets, mugs, stools, and dismantling or cleaning appliances.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "unfurnished-apartment",
+      "group": "Home deep cleaning",
+      "name": "Unfurnished apartment",
+      "description": "Deep cleaning for an unfurnished home.",
+      "icon": "⌂",
+      "variants": [
+        {
+          "id": "ua-1",
+          "label": "1 BHK",
+          "pricePaise": 319900
+        },
+        {
+          "id": "ua-2",
+          "label": "2 BHK",
+          "pricePaise": 349900
+        },
+        {
+          "id": "ua-3",
+          "label": "3 BHK",
+          "pricePaise": 429900
+        },
+        {
+          "id": "ua-4",
+          "label": "4 BHK",
+          "pricePaise": 549900
+        },
+        {
+          "id": "ua-5",
+          "label": "5 BHK",
+          "pricePaise": 599900
+        }
+      ],
+      "note": "For residential properties with no ongoing renovation.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "furnished-apartment",
+      "group": "Home deep cleaning",
+      "name": "Furnished apartment",
+      "description": "Deep cleaning for a lived-in home.",
+      "icon": "⌂",
+      "variants": [
+        {
+          "id": "fa-1",
+          "label": "1 BHK",
+          "pricePaise": 349900
+        },
+        {
+          "id": "fa-2",
+          "label": "2 BHK",
+          "pricePaise": 389900
+        },
+        {
+          "id": "fa-3",
+          "label": "3 BHK",
+          "pricePaise": 489900
+        },
+        {
+          "id": "fa-4",
+          "label": "4 BHK",
+          "pricePaise": 619900
+        },
+        {
+          "id": "fa-5",
+          "label": "5 BHK",
+          "pricePaise": 729900
+        }
+      ],
+      "note": "For residential properties with no ongoing renovation.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "unfurnished-bungalow",
+      "group": "Home deep cleaning",
+      "name": "Unfurnished bungalow",
+      "description": "Room-by-room care for your bungalow.",
+      "icon": "⌂",
+      "variants": [
+        {
+          "id": "ub-1",
+          "label": "2 BHK",
+          "pricePaise": 399900
+        },
+        {
+          "id": "ub-2",
+          "label": "3 BHK",
+          "pricePaise": 529900
+        },
+        {
+          "id": "ub-3",
+          "label": "4 BHK",
+          "pricePaise": 739900
+        },
+        {
+          "id": "ub-4",
+          "label": "5 BHK",
+          "pricePaise": 929900
+        }
+      ],
+      "note": "For residential properties with no ongoing renovation. Excludes glue or paint stain removal, inaccessible areas, and wet wiping walls and ceilings.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "furnished-bungalow",
+      "group": "Home deep cleaning",
+      "name": "Furnished bungalow",
+      "description": "A complete refresh for your bungalow.",
+      "icon": "⌂",
+      "variants": [
+        {
+          "id": "fb-1",
+          "label": "2 BHK",
+          "pricePaise": 439900
+        },
+        {
+          "id": "fb-2",
+          "label": "3 BHK",
+          "pricePaise": 589900
+        },
+        {
+          "id": "fb-3",
+          "label": "4 BHK",
+          "pricePaise": 789900
+        },
+        {
+          "id": "fb-4",
+          "label": "5 BHK",
+          "pricePaise": 989900
+        }
+      ],
+      "note": "For residential properties with no ongoing renovation. Excludes glue or paint stain removal, inaccessible areas, and wet wiping walls and ceilings.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "combo",
+      "group": "Home deep cleaning",
+      "name": "Bedroom + living room combo",
+      "description": "Choose a combination that fits your home.",
+      "icon": "⌂",
+      "variants": [
+        {
+          "id": "combo-1",
+          "label": "2 bedrooms + 1 living room",
+          "pricePaise": 279900
+        },
+        {
+          "id": "combo-2",
+          "label": "3 bedrooms + 1 living room",
+          "pricePaise": 369900
+        },
+        {
+          "id": "combo-3",
+          "label": "4 bedrooms + 1 living room",
+          "pricePaise": 459900
+        },
+        {
+          "id": "combo-4",
+          "label": "5 bedrooms + 1 living room",
+          "pricePaise": 549900
+        },
+        {
+          "id": "combo-5",
+          "label": "6 bedrooms + 1 living room",
+          "pricePaise": 639900
+        }
+      ],
+      "note": "Excludes glue and paint removal, bathroom and balcony cleaning, wet wiping walls and ceilings, emptying cabinets or furniture, chandeliers and false ceilings, and repairs.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null
+    },
+    {
+      "id": "combo-addons",
+      "group": "Home deep cleaning",
+      "name": "Combo add-ons",
+      "description": "Add these to a bedroom + living room combo.",
+      "icon": "+",
+      "variants": [
+        {
+          "id": "addon-1",
+          "label": "Empty kitchen cleaning",
+          "pricePaise": 124900
+        },
+        {
+          "id": "addon-2",
+          "label": "Occupied kitchen cleaning",
+          "pricePaise": 154900
+        },
+        {
+          "id": "addon-3",
+          "label": "Balcony cleaning",
+          "pricePaise": 39900
+        },
+        {
+          "id": "addon-4",
+          "label": "Bathroom cleaning",
+          "pricePaise": 39900
+        }
+      ],
+      "note": "These are add-ons to the bedroom + living room combo.",
+      "priceType": "RATE_CARD",
+      "samplePricePaise": null,
+      "requiresService": "combo"
+    },
+    {
+      "id": "pest",
+      "group": "Pest control",
+      "name": "Pest control",
+      "description": "Help with cockroaches, ants, bed bugs, mosquitoes and flies.",
+      "icon": "✳",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 149900
+    },
+    {
+      "id": "interiors",
+      "group": "Interiors & repairs",
+      "name": "Interior works",
+      "description": "Thoughtful interiors for residential and commercial spaces.",
+      "icon": "▧",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 999900
+    },
+    {
+      "id": "painting",
+      "group": "Interiors & repairs",
+      "name": "Painting",
+      "description": "Painting and finishing for your space.",
+      "icon": "▧",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 249900
+    },
+    {
+      "id": "carpentry",
+      "group": "Interiors & repairs",
+      "name": "Carpentry",
+      "description": "Woodwork, installations and repairs.",
+      "icon": "▧",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 79900
+    },
+    {
+      "id": "repairs",
+      "group": "Interiors & repairs",
+      "name": "Repairs & maintenance",
+      "description": "Help with repairs and routine maintenance.",
+      "icon": "⚒",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 49900
+    },
+    {
+      "id": "plumbing",
+      "group": "Interiors & repairs",
+      "name": "Plumbing",
+      "description": "Plumbing installation and repairs.",
+      "icon": "⚒",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 39900
+    },
+    {
+      "id": "electrical",
+      "group": "Interiors & repairs",
+      "name": "Electrical services",
+      "description": "Electrical work for homes and workplaces.",
+      "icon": "ϟ",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 39900
+    },
+    {
+      "id": "facility",
+      "group": "Facility & security",
+      "name": "Facility management",
+      "description": "Ongoing support for residential and commercial facilities.",
+      "icon": "▤",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 599900
+    },
+    {
+      "id": "housekeeping",
+      "group": "Facility & security",
+      "name": "Housekeeping & manpower",
+      "description": "Housekeeping and manpower support.",
+      "icon": "▤",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 149900
+    },
+    {
+      "id": "security",
+      "group": "Facility & security",
+      "name": "Security services",
+      "description": "Discuss security staffing for your property.",
+      "icon": "▤",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 299900
+    },
+    {
+      "id": "property",
+      "group": "Facility & security",
+      "name": "Property maintenance",
+      "description": "Maintenance support for properties.",
+      "icon": "▤",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 199900
+    },
+    {
+      "id": "cctv",
+      "group": "IT & networking",
+      "name": "CCTV installation",
+      "description": "Camera installation and security setup.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 149900
+    },
+    {
+      "id": "network",
+      "group": "IT & networking",
+      "name": "Network & Wi-Fi setup",
+      "description": "Internet wiring, network setup and Wi-Fi solutions.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 99900
+    },
+    {
+      "id": "it-support",
+      "group": "IT & networking",
+      "name": "IT support & maintenance",
+      "description": "Workplace IT support and maintenance.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 79900
+    },
+    {
+      "id": "cabling",
+      "group": "IT & networking",
+      "name": "Data & cable management",
+      "description": "Structured cabling for your workplace.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 99900
+    },
+    {
+      "id": "office",
+      "group": "IT & networking",
+      "name": "Office setup & networking",
+      "description": "Workplace setup and office networking.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 299900
+    },
+    {
+      "id": "smart-security",
+      "group": "IT & networking",
+      "name": "Smart security solutions",
+      "description": "Connected security for your premises.",
+      "icon": "⌘",
+      "variants": [],
+      "note": "Sample price for planning only. The final price depends on the work and will be confirmed by RDV.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": 199900
+    }
+  ]
+}

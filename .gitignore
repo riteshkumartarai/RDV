@@ -1,0 +1,11 @@
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pyc
+node_modules/
+.next/
+*.tsbuildinfo
+*.log
+RDV-website-transfer/
+RDV-website-transfer.zip

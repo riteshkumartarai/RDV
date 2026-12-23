@@ -1,0 +1,21 @@
+{
+  "name": "rdv-interiors",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname ::1 --port 3019",
+    "build": "next build",
+    "start": "next start --hostname ::1 --port 3019"
+  },
+  "dependencies": {
+    "next": "15.5.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.8",
+    "jsdom": "^26.1.0",
+    "typescript": "5.8.3"
+  }
+}
