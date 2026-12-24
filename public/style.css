@@ -7,3 +7,8 @@
 .art-interiors{background-image:linear-gradient(0deg,rgba(12,29,34,.48),transparent 65%),url('/images/services-home.webp');background-size:100% 100%,300% 300%;background-position:center,50% 100%}
 .art-clean{background-image:linear-gradient(0deg,rgba(12,29,34,.48),transparent 65%),url('/images/services-home.webp');background-size:100% 100%,300% 300%;background-position:center,0 50%;filter:none}
 .art-maintain{background-image:linear-gradient(0deg,rgba(12,29,34,.48),transparent 65%),url('/images/services-facilities.webp');background-size:100% 100%,300% 300%;background-position:center,50% 0;filter:none}
+/* Original RDV emblem, framed to complement the existing wordmark. */
+.brand-logo{display:block;flex:none;width:60px;height:44px;border-radius:7px;border:1px solid #c9a46b;background:#001039 url('/images/rdv-emblem.svg?v=2') center / contain no-repeat}
+.footer-brand .brand-logo{width:220px;height:122px;border:0;border-radius:2px;background-image:url('/images/rdv-logo.jpg');background-position:center;background-size:100% auto}
+.footer-brand .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:720px){.brand-logo{width:48px;height:38px}.footer-brand .brand-logo{width:200px;height:112px}}
