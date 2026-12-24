@@ -589,6 +589,168 @@
       "requiresService": "combo"
     },
     {
+      "id": "gel-pest",
+      "group": "Pest control",
+      "name": "Gel-based cockroach treatment",
+      "description": "Targeted gel bait for cockroach activity in kitchens, cabinets and bathrooms.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "gel-pest-1",
+          "label": "Kitchen and bathroom",
+          "pricePaise": 89900
+        },
+        {
+          "id": "gel-pest-2",
+          "label": "1 BHK",
+          "pricePaise": 119900
+        },
+        {
+          "id": "gel-pest-3",
+          "label": "2 BHK",
+          "pricePaise": 149900
+        }
+      ],
+      "note": "RDV will inspect activity and choose suitable bait placement. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
+      "id": "chemical-pest",
+      "group": "Pest control",
+      "name": "Chemical spray treatment",
+      "description": "Targeted spray for crawling insects around hiding places and entry points.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "chemical-pest-1",
+          "label": "1 BHK",
+          "pricePaise": 109900
+        },
+        {
+          "id": "chemical-pest-2",
+          "label": "2 BHK",
+          "pricePaise": 149900
+        },
+        {
+          "id": "chemical-pest-3",
+          "label": "3 BHK",
+          "pricePaise": 189900
+        }
+      ],
+      "note": "The team will confirm preparation and re-entry guidance. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
+      "id": "herbal-pest",
+      "group": "Pest control",
+      "name": "Herbal pest treatment",
+      "description": "A plant-derived treatment option for selected crawling-pest areas.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "herbal-pest-1",
+          "label": "1 BHK",
+          "pricePaise": 119900
+        },
+        {
+          "id": "herbal-pest-2",
+          "label": "2 BHK",
+          "pricePaise": 159900
+        },
+        {
+          "id": "herbal-pest-3",
+          "label": "3 BHK",
+          "pricePaise": 199900
+        }
+      ],
+      "note": "Suitability depends on the pest and infestation; follow the technician’s instructions. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
+      "id": "bed-bug-pest",
+      "group": "Pest control",
+      "name": "Bed bug treatment",
+      "description": "Inspection and treatment focused on mattresses, bed frames and nearby hiding spots.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "bed-bug-pest-1",
+          "label": "1 bedroom",
+          "pricePaise": 149900
+        },
+        {
+          "id": "bed-bug-pest-2",
+          "label": "2 bedrooms",
+          "pricePaise": 249900
+        },
+        {
+          "id": "bed-bug-pest-3",
+          "label": "3 bedrooms",
+          "pricePaise": 349900
+        }
+      ],
+      "note": "Room preparation and follow-up visits may be needed. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
+      "id": "mosquito-pest",
+      "group": "Pest control",
+      "name": "Mosquito control",
+      "description": "Inspection of breeding areas with targeted indoor or outdoor treatment.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "mosquito-pest-1",
+          "label": "Indoor, up to 1 BHK",
+          "pricePaise": 99900
+        },
+        {
+          "id": "mosquito-pest-2",
+          "label": "Indoor and balcony, up to 2 BHK",
+          "pricePaise": 149900
+        },
+        {
+          "id": "mosquito-pest-3",
+          "label": "Indoor and outdoor, up to 3 BHK",
+          "pricePaise": 199900
+        }
+      ],
+      "note": "Removing standing water is important; coverage depends on site conditions. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
+      "id": "termite-pest",
+      "group": "Pest control",
+      "name": "Termite inspection and treatment",
+      "description": "Assessment of termite activity and targeted treatment for affected wood or entry points.",
+      "icon": "✳",
+      "variants": [
+        {
+          "id": "termite-pest-1",
+          "label": "1 affected room",
+          "pricePaise": 249900
+        },
+        {
+          "id": "termite-pest-2",
+          "label": "2 affected rooms",
+          "pricePaise": 399900
+        },
+        {
+          "id": "termite-pest-3",
+          "label": "3 affected rooms",
+          "pricePaise": 599900
+        }
+      ],
+      "note": "A site inspection is required; structural work and follow-up are quoted separately. Prices are sample estimates. RDV will confirm the method, visits and final price after reviewing the work.",
+      "priceType": "SAMPLE",
+      "samplePricePaise": null
+    },
+    {
       "id": "pest",
       "group": "Pest control",
       "name": "Pest control",

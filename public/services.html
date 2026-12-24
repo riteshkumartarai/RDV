@@ -1,17 +1,469 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#152635"><meta name="description" content="Explore RDV Interiors services, compare cleaning prices and request a convenient visit."><title>Explore services | RDV Interiors</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/services.css"><script src="/services.js" defer></script></head>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#152635">
+    <meta name="description"
+        content="Explore RDV Interiors services, compare cleaning prices and request a convenient visit.">
+    <title>Explore services | RDV Interiors</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/services.css">
+    <script src="/services.js" defer></script>
+</head>
+
 <body>
-<div class="topbar"><div class="wrap topbar-inner"><span>DESIGN, BUILD, AND EXCELLENCE</span><span>Care for every kind of space</span><a href="tel:+918299675262">Need help? +91 82996 75262 ↗</a></div></div>
-<header class="catalog-header"><div class="wrap catalog-nav"><a class="brand" href="/" aria-label="RDV Interiors home"><span class="brand-mark">R<span>D</span></span><span class="brand-name">RDV <b>INTERIORS</b><small>DESIGN · BUILD · EXCELLENCE</small></span></a><nav aria-label="Main navigation"><a href="/">Home</a><a class="active" href="/services.html">Our services</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav><button type="button" class="cart-trigger" id="open-cart" aria-label="Open cart"><span class="bag-icon">▢</span> <span class="cart-word">Your cart</span> <b class="cart-count">0</b></button></div></header>
-<main><section class="catalog-hero"><div class="wrap catalog-hero-inner"><div><div class="eyebrow light"><span></span> THE RDV SERVICE COLLECTION</div><h1>Care for your space,<br><em>made simple.</em></h1><p>From the little refreshes to the bigger plans, find the right service for your home or business.</p><a href="#browse" class="hero-browse">Explore services <span>↓</span></a></div><div class="hero-note"><span>01 / ALL YOUR SPACE NEEDS</span><p>One team.<br><em>Every service.</em></p><small>THOUGHTFUL CARE, FROM START TO FINISH</small></div></div></section>
-<div class="catalog-promise"><div class="wrap"><span><b>✧</b> Rate-card prices & sample estimates</span><span><b>◇</b> One team, many services</span><span><b>⌁</b> Request a time that suits you</span></div></div>
-<section id="browse" class="catalog-content wrap"><div class="catalog-title"><div><div class="eyebrow"><span></span> MADE FOR YOUR EVERYDAY</div><h2>Find your <em>kind of care.</em></h2><p>Explore services, choose an option and build your request.</p></div><a href="/rate-card.pdf" target="_blank" rel="noopener">View original rate card ↗</a></div>
-<div class="toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search services</span><input id="service-search" type="search" placeholder="Search a service, e.g. sofa cleaning"></label><div class="toolbar-note"><span>✳</span> Need something else? <a href="https://wa.me/919794317042">Talk to us ↗</a></div></div>
-<div class="catalog-layout"><aside class="category-panel"><p>EXPLORE BY CATEGORY</p><div id="category-tabs" class="category-tabs" aria-label="Service categories"></div><div class="help-card"><span>HERE TO HELP</span><h3>Not sure where<br>to start?</h3><p>Tell us a little about what you need.</p><a href="tel:+918299675262">Call our team ↗</a></div></aside><div class="catalog-main"><div class="results-heading"><div><h3 id="results-title">All services</h3><p id="results-count" aria-live="polite">Loading our services…</p></div><span>RATE-CARD & SAMPLE PRICES</span></div><div id="service-list" class="service-list" aria-live="polite"></div><div id="empty-results" class="empty-results" hidden><strong>No services found</strong><p>Try another search or category, or talk to our team for a custom request.</p><button type="button" id="clear-search">Show all services</button></div><div id="catalog-error" class="empty-results" hidden><strong>We couldn’t load the service list.</strong><p>Please refresh the page or contact our team.</p><a href="https://wa.me/919794317042">Chat on WhatsApp ↗</a></div></div></div></section>
-<section class="catalog-bottom"><div class="wrap"><div><div class="eyebrow light"><span></span> GOOD TO KNOW</div><h2>A little clarity<br><em>before we begin.</em></h2></div><div class="bottom-detail"><span>01</span><p><b>Prices with context</b>Cleaning prices come from the RDV rate card. Other displayed amounts are sample prices for planning only; RDV will confirm the final quote.</p></div><div class="bottom-detail"><span>02</span><p><b>Time that works for you</b>Your selected time is a preference. Our team will confirm availability before scheduling.</p></div><div class="bottom-detail"><span>03</span><p><b>Here when you need us</b>Questions about your space? Reach us at <a href="tel:+918299675262">+91 82996 75262</a>.</p></div></div></section></main>
-<footer><div class="wrap"><div class="footer-top"><div><a class="brand footer-brand" href="/"><span class="brand-mark">R<span>D</span></span><span class="brand-name">RDV <b>INTERIORS</b><small>DESIGN · BUILD · EXCELLENCE</small></span></a><p>Thoughtful spaces. Dependable care.<br>One team for the places that matter.</p></div><div><small>EXPLORE</small><a href="/services.html">Our services</a><a href="/#about">About us</a><a href="/rate-card.pdf">Rate card</a></div><div><small>GET IN TOUCH</small><a href="tel:+918299675262">+91 82996 75262</a><a href="mailto:rdvinteriorspvtltd@gmail.com">Email us</a><a href="https://wa.me/919794317042">WhatsApp ↗</a></div><div class="footer-message">Let’s make your<br><em>space better.</em><a href="/#contact">START A CONVERSATION ↗</a></div></div><div class="footer-bottom"><span>© 2026 RDV INTERIORS PVT LTD</span><span>DESIGN, BUILD, AND EXCELLENCE</span><a href="#">BACK TO TOP ↑</a></div></div></footer>
-<button class="mobile-cart" id="mobile-cart" type="button" aria-haspopup="dialog" aria-controls="cart-overlay" hidden><span class="sticky-cart-copy">View your cart <b class="cart-count">0</b><small>Review your services</small></span><span class="sticky-cart-price"><small>EST. TOTAL</small><strong id="mobile-cart-total">₹0 ↗</strong></span></button>
-<div class="overlay" id="cart-overlay" hidden><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="drawer-head"><div><small>YOUR SELECTION</small><h2 id="cart-title">Your cart <span class="cart-count">0</span></h2></div><button class="icon-close" type="button" data-close="cart" aria-label="Close cart">×</button></div><div id="cart-content" class="drawer-content"></div><div id="cart-footer" class="drawer-footer"></div></aside></div>
-<div class="overlay checkout-overlay" id="checkout-overlay" hidden><section class="checkout" role="dialog" aria-modal="true" aria-labelledby="checkout-title"><div class="checkout-top"><div><small>YOUR SERVICE REQUEST</small><h2 id="checkout-title">A few details, and you’re set.</h2></div><button class="icon-close" type="button" data-close="checkout" aria-label="Close checkout">×</button></div><div id="checkout-body"><div class="checkout-progress"><span><b>1</b> Your details</span><i></i><span><b>2</b> Review request</span></div><form id="checkout-form"><div class="checkout-grid"><div class="checkout-fields"><h3>Where should we come?</h3><p>We’ll contact you to confirm the details and availability.</p><div class="form-row"><label>Full name<input name="name" autocomplete="name" minlength="2" maxlength="100" required placeholder="Your name"></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" pattern="[+0-9() -]{10,20}" maxlength="20" required placeholder="Your phone number"></label></div><label>Full address<textarea name="address" autocomplete="street-address" minlength="5" maxlength="500" rows="2" required placeholder="House / flat, building and street"></textarea></label><div class="form-row"><label>City<input name="city" autocomplete="address-level2" minlength="2" maxlength="100" required placeholder="Your city"></label><label>PIN code<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" required placeholder="6-digit PIN code"></label></div><h3>When works for you?</h3><p>This is a preferred time, subject to confirmation.</p><div class="form-row"><label>Preferred date<input name="date" id="preferred-date" type="date" required></label><label>Preferred time<select name="slot" required><option value="">Choose a time</option><option>08:00–10:00</option><option>10:00–12:00</option><option>12:00–14:00</option><option>14:00–16:00</option><option>16:00–18:00</option><option>18:00–20:00</option></select></label></div><label>Anything else? <span>(optional)</span><textarea name="notes" maxlength="1000" rows="2" placeholder="Tell us about your space or the work needed"></textarea></label><h3>Payment preference</h3><p>No payment is collected on this website.</p><label class="payment-option"><input type="radio" name="payment" value="LATER" checked><span><b>Discuss payment with RDV</b><small>Our team will confirm the final price and payment terms.</small></span></label><label class="payment-option"><input type="radio" name="payment" value="DEMO"><span><b>Preview demo QR payment</b><small>For demonstration only. This does not make a payment.</small></span></label><div id="demo-qr" class="demo-qr" hidden><div class="fake-qr" aria-hidden="true"><span>DEMO</span></div><div><strong>RDV INTERIORS PVT LTD</strong><p>DEMO ONLY · NOT SCANNABLE</p><small>No money will be transferred. Do not use this image to pay.</small></div></div></div><aside class="checkout-summary"><h3>Your request</h3><div id="checkout-items"></div><div id="checkout-totals"></div><p class="checkout-disclaimer">The final scope, price, visit fee terms and availability will be confirmed by RDV. This is a request, not a confirmed appointment.</p><button type="submit" class="button submit-request">Continue to WhatsApp <span>↗</span></button><p id="checkout-status" role="status" aria-live="polite"></p><p class="privacy-note">Your request is sent only after you tap Send in WhatsApp.</p></aside></div></form></div></section></div>
-<div id="toast" class="toast"><span class="toast-check" aria-hidden="true">✓</span><span id="toast-message" role="status" aria-live="polite"></span><button id="toast-view" type="button" hidden>View cart ↗</button></div>
-</body></html>
+
+    <div class="topbar">
+        <div class="wrap topbar-inner">
+            <span>DESIGN, BUILD, AND EXCELLENCE</span>
+            <span>Care for every kind of space</span>
+            <a href="tel:+918299675262">Need help? +91 82996 75262 ↗</a>
+        </div>
+    </div>
+
+    <header class="catalog-header">
+        <div class="wrap catalog-nav">
+
+            <a class="brand" href="/" aria-label="RDV Interiors home">
+                <span class="brand-logo" aria-hidden="true"></span>
+                <span class="brand-name">
+                    RDV <b>INTERIORS</b>
+                    <small>DESIGN · BUILD · EXCELLENCE</small>
+                </span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a class="active" href="/services.html">Our services</a>
+                <a href="/clients.html">Our clients</a>
+                <a href="/#about">About</a>
+                <a href="/#contact">Contact</a>
+            </nav>
+
+            <button type="button" class="cart-trigger" id="open-cart" aria-label="Open cart">
+                <span class="bag-icon">▢</span>
+                <span class="cart-word">Your cart</span>
+                <b class="cart-count">0</b>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="catalog-hero">
+            <div class="wrap catalog-hero-inner">
+
+                <div>
+                    <div class="eyebrow light">
+                        <span></span> THE RDV SERVICE COLLECTION
+                    </div>
+
+                    <h1>
+                        Care for your space,<br>
+                        <em>made simple.</em>
+                    </h1>
+
+                    <p>
+                        From the little refreshes to the bigger plans, find the right
+                        service for your home or business.
+                    </p>
+
+                    <a href="#browse" class="hero-browse">
+                        Explore services <span>↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>01 / ALL YOUR SPACE NEEDS</span>
+                    <p>One team.<br><em>Every service.</em></p>
+                    <small>THOUGHTFUL CARE, FROM START TO FINISH</small>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="catalog-promise">
+            <div class="wrap">
+                <span><b>✧</b> Rate-card prices & sample estimates</span>
+                <span><b>◇</b> One team, many services</span>
+                <span><b>⌁</b> Request a time that suits you</span>
+            </div>
+        </div>
+
+        <section id="browse" class="catalog-content wrap">
+
+            <div class="catalog-title">
+                <div>
+                    <div class="eyebrow">
+                        <span></span> MADE FOR YOUR EVERYDAY
+                    </div>
+                    <h2>Find your <em>kind of care.</em></h2>
+                    <p>Explore services, choose an option and build your request.</p>
+                </div>
+
+                <a href="/rate-card.pdf" target="_blank" rel="noopener">
+                    View original rate card ↗
+                </a>
+            </div>
+
+            <div class="toolbar">
+                <label class="search-box">
+                    <span aria-hidden="true">⌕</span>
+                    <span class="sr-only">Search services</span>
+                    <input id="service-search" type="search" placeholder="Search a service, e.g. sofa cleaning">
+                </label>
+
+                <div class="toolbar-note">
+                    <span>✳</span>
+                    Need something else?
+                    <a href="https://wa.me/919794317042">Talk to us ↗</a>
+                </div>
+            </div>
+
+            <div class="catalog-layout">
+
+                <aside class="category-panel">
+                    <p>EXPLORE BY CATEGORY</p>
+
+                    <div id="category-tabs" class="category-tabs" aria-label="Service categories"></div>
+
+                    <div class="help-card">
+                        <span>HERE TO HELP</span>
+                        <h3>Not sure where<br>to start?</h3>
+                        <p>Tell us a little about what you need.</p>
+                        <a href="tel:+918299675262">Call our team ↗</a>
+                    </div>
+                </aside>
+
+                <div class="catalog-main">
+
+                    <div class="results-heading">
+                        <div>
+                            <h3 id="results-title">All services</h3>
+                            <p id="results-count" aria-live="polite">
+                                Loading our services…
+                            </p>
+                        </div>
+                        <span>RATE-CARD & SAMPLE PRICES</span>
+                    </div>
+
+                    <div id="service-list" class="service-list" aria-live="polite"></div>
+
+                    <div id="empty-results" class="empty-results" hidden>
+                        <strong>No services found</strong>
+                        <p>
+                            Try another search or category, or talk to our team
+                            for a custom request.
+                        </p>
+                        <button type="button" id="clear-search">
+                            Show all services
+                        </button>
+                    </div>
+
+                    <div id="catalog-error" class="empty-results" hidden>
+                        <strong>We couldn’t load the service list.</strong>
+                        <p>Please refresh the page or contact our team.</p>
+                        <a href="https://wa.me/919794317042">
+                            Chat on WhatsApp ↗
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-bottom">
+            <div class="wrap">
+
+                <div>
+                    <div class="eyebrow light">
+                        <span></span> GOOD TO KNOW
+                    </div>
+                    <h2>A little clarity<br><em>before we begin.</em></h2>
+                </div>
+
+                <div class="bottom-detail">
+                    <span>01</span>
+                    <p>
+                        <b>Prices with context</b>
+                        Cleaning prices come from the RDV rate card. Other displayed
+                        amounts are sample prices for planning only; RDV will confirm
+                        the final quote.
+                    </p>
+                </div>
+
+                <div class="bottom-detail">
+                    <span>02</span>
+                    <p>
+                        <b>Time that works for you</b>
+                        Your selected time is a preference. Our team will confirm
+                        availability before scheduling.
+                    </p>
+                </div>
+
+                <div class="bottom-detail">
+                    <span>03</span>
+                    <p>
+                        <b>Here when you need us</b>
+                        Questions about your space? Reach us at
+                        <a href="tel:+918299675262">+91 82996 75262</a>.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+
+            <div class="footer-top">
+
+                <div>
+                    <a class="brand footer-brand" href="/">
+                        <span class="brand-logo" aria-hidden="true"></span>
+                        <span class="brand-name">
+                            RDV <b>INTERIORS</b>
+                            <small>DESIGN · BUILD · EXCELLENCE</small>
+                        </span>
+                    </a>
+
+                    <p>
+                        Thoughtful spaces. Dependable care.<br>
+                        One team for the places that matter.
+                    </p>
+                </div>
+
+                <div>
+                    <small>EXPLORE</small>
+                    <a href="/services.html">Our services</a>
+                    <a href="/clients.html">Our clients</a>
+                    <a href="/#about">About us</a>
+                    <a href="/rate-card.pdf">Rate card</a>
+                </div>
+
+                <div>
+                    <small>GET IN TOUCH</small>
+                    <a href="tel:+918299675262">+91 82996 75262</a>
+                    <a href="mailto:rdvinteriorspvtltd@gmail.com">Email us</a>
+                    <a href="https://wa.me/919794317042">WhatsApp ↗</a>
+                </div>
+
+                <div class="footer-message">
+                    Let’s make your<br>
+                    <em>space better.</em>
+                    <a href="/#contact">START A CONVERSATION ↗</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 RDV INTERIORS PVT LTD</span>
+                <span>DESIGN, BUILD, AND EXCELLENCE</span>
+                <a href="#">BACK TO TOP ↑</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <button class="mobile-cart" id="mobile-cart" type="button" aria-haspopup="dialog" aria-controls="cart-overlay"
+        hidden>
+        <span class="sticky-cart-copy">
+            View your cart
+            <b class="cart-count">0</b>
+            <small>Review your services</small>
+        </span>
+
+        <span class="sticky-cart-price">
+            <small>EST. TOTAL</small>
+            <strong id="mobile-cart-total">₹0 ↗</strong>
+        </span>
+    </button>
+
+    <div class="overlay" id="cart-overlay" hidden>
+        <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+
+            <div class="drawer-head">
+                <div>
+                    <small>YOUR SELECTION</small>
+                    <h2 id="cart-title">
+                        Your cart <span class="cart-count">0</span>
+                    </h2>
+                </div>
+
+                <button class="icon-close" type="button" data-close="cart" aria-label="Close cart">×</button>
+            </div>
+
+            <div id="cart-content" class="drawer-content"></div>
+            <div id="cart-footer" class="drawer-footer"></div>
+
+        </aside>
+    </div>
+
+    <div class="overlay checkout-overlay" id="checkout-overlay" hidden>
+        <section class="checkout" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+
+            <div class="checkout-top">
+                <div>
+                    <small>YOUR SERVICE REQUEST</small>
+                    <h2 id="checkout-title">A few details, and you’re set.</h2>
+                </div>
+
+                <button class="icon-close" type="button" data-close="checkout" aria-label="Close checkout">×</button>
+            </div>
+
+            <div id="checkout-body">
+
+                <div class="checkout-progress">
+                    <span><b>1</b> Your details</span>
+                    <i></i>
+                    <span><b>2</b> Review request</span>
+                </div>
+
+                <form id="checkout-form">
+
+                    <div class="checkout-grid">
+
+                        <div class="checkout-fields">
+
+                            <h3>Where should we come?</h3>
+                            <p>We’ll contact you to confirm the details and availability.</p>
+
+                            <div class="form-row">
+
+                                <label>
+                                    Full name
+                                    <input name="name" autocomplete="name" minlength="2" maxlength="100" required
+                                        placeholder="Your name">
+                                </label>
+
+                                <label>
+                                    Phone number
+                                    <input name="phone" type="tel" autocomplete="tel" pattern="[+0-9() -]{10,20}"
+                                        maxlength="20" required placeholder="Your phone number">
+                                </label>
+
+                            </div>
+
+                            <label>
+                                Full address
+                                <textarea name="address" autocomplete="street-address" minlength="5" maxlength="500"
+                                    rows="2" required placeholder="House / flat, building and street"></textarea>
+                            </label>
+
+                            <div class="form-row">
+
+                                <label>
+                                    City
+                                    <input name="city" autocomplete="address-level2" minlength="2" maxlength="100"
+                                        required placeholder="Your city">
+                                </label>
+
+                                <label>
+                                    PIN code
+                                    <input name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6"
+                                        autocomplete="postal-code" required placeholder="6-digit PIN code">
+                                </label>
+
+                            </div>
+
+                            <h3>When works for you?</h3>
+                            <p>This is a preferred time, subject to confirmation.</p>
+
+                            <div class="form-row">
+
+                                <label>
+                                    Preferred date
+                                    <input name="date" id="preferred-date" type="date" required>
+                                </label>
+
+                                <label>
+                                    Preferred time
+                                    <select name="slot" required>
+                                        <option value="">Choose a time</option>
+                                        <option>08:00–10:00</option>
+                                        <option>10:00–12:00</option>
+                                        <option>12:00–14:00</option>
+                                        <option>14:00–16:00</option>
+                                        <option>16:00–18:00</option>
+                                        <option>18:00–20:00</option>
+                                    </select>
+                                </label>
+
+                            </div>
+
+                            <label>
+                                Anything else? <span>(optional)</span>
+                                <textarea name="notes" maxlength="1000" rows="2"
+                                    placeholder="Tell us about your space or the work needed"></textarea>
+                            </label>
+
+                            <h3>Payment preference</h3>
+                            <p>No payment is collected on this website.</p>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="LATER" checked>
+                                <span>
+                                    <b>Discuss payment with RDV</b>
+                                    <small>
+                                        Our team will confirm the final price and payment terms.
+                                    </small>
+                                </span>
+                            </label>
+
+                        </div>
+
+                        <aside class="checkout-summary">
+
+                            <h3>Your request</h3>
+
+                            <div id="checkout-items"></div>
+                            <div id="checkout-totals"></div>
+
+                            <p class="checkout-disclaimer">
+                                The final scope, price, visit fee terms and availability
+                                will be confirmed by RDV. This is a request, not a
+                                confirmed appointment.
+                            </p>
+
+                            <button type="submit" class="button submit-request">
+                                Continue to WhatsApp <span>↗</span>
+                            </button>
+
+                            <p id="checkout-status" role="status" aria-live="polite"></p>
+
+                            <p class="privacy-note">
+                                Your request is sent only after you tap Send in WhatsApp.
+                            </p>
+
+                        </aside>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+    </div>
+
+    <div id="toast" class="toast">
+        <span class="toast-check" aria-hidden="true">✓</span>
+        <span id="toast-message" role="status" aria-live="polite"></span>
+        <button id="toast-view" type="button" hidden>View cart ↗</button>
+    </div>
+
+</body>
+
+</html>

@@ -25,7 +25,7 @@ form.addEventListener('submit', event => {
     `City: ${values.city.trim()}`,
     ...(values.message?.trim() ? [`Details: ${values.message.trim()}`] : [])
   ].join('\n');
-  const url = `https://wa.me/919794317042?text=${encodeURIComponent(message)}`;
+  const url = `https://wa.me/918299675262?text=${encodeURIComponent(message)}`;
   const status = document.querySelector('#form-status');
   status.textContent = 'WhatsApp will open with your enquiry. Please tap Send there. ';
   const retry = document.createElement('a');
